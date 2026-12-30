@@ -1,7 +1,7 @@
 ---
 name: create-agent
 description: Создай самостоятельного агента для повторяемой операции бизнеса, задай границы решений и проверь его на контрольных случаях. Используй для проектирования нового исполнителя или переработки роли с ошибками.
-license: "AutoStudio.io | AS-B973D0D3A45F28AD0B9E | AS-1.0 | См. LICENSE.txt"
+license: "AutoStudio.io | AS-B973D0D3A45F28AD0B9E | AS-Free-1.0 | См. LICENSE.txt"
 ---
 # Передача операции агенту
 
@@ -24,4 +24,4 @@ python3 scripts/check.py pilot/expected.json answers.json
 
 ---
 
-© AutoStudio.io · AS-B973D0D3A45F28AD0B9E · AS-1.0. Коммерческая работа по договору. Передача и распространение навыка запрещены. См. LICENSE.txt.
+© AutoStudio.io · AS-Free-1.0. Условия бесплатного использования в LICENSE.txt.

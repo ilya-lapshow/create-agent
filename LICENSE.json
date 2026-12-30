@@ -1,7 +1,7 @@
 {
   "id": "AS-B973D0D3A45F28AD0B9E",
   "holder": "AutoStudio.io",
-  "edition": "AS-1.0",
+  "edition": "AS-Free-1.0",
   "product": "AutoStudio.io · Создай мне агента",
   "agent": "create-agent",
   "version": "1.0.0",
@@ -10,6 +10,11 @@
   "transfer": false,
   "redistribution": false,
   "sublicensing": false,
-  "licensee": "individual-order",
-  "terms_sha256": "f32c8692781cd12fccd78ee774ff8591fe135de31a3b43ec42186cccbaeddd29"
+  "licensee": "public",
+  "terms_sha256": "04eba5c0543ac49b65af295aaf1e5a2dd345ec4671fa299cf70936fcfacb2a6a",
+  "personal_use": true,
+  "business_use": true,
+  "fee_required": false,
+  "attribution": true,
+  "resale": false
 }
